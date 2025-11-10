@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIPS - All In Packaging Solution | Safety & Clean</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-green: #00793B;
+            --primary-blue: #1A237E;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-blue) 100%);
+            padding: 100px 0;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .feature-card {
+            padding: 2rem;
+            border-radius: 10px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .product-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: white;
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background: #f0f0f0;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-green);
+        }
+
+        .btn-primary {
+            background-color: var(--primary-green);
+            border-color: var(--primary-green);
+        }
+
+        .btn-primary:hover {
+            background-color: #005a2b;
+            border-color: #005a2b;
+        }
+
+        .site-footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 3rem 0;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-green) 100%);
+            padding: 80px 0;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <svg xmlns='http://www.w3.org/2000/svg' width='150' height='60' viewBox='0 0 200 80'>
+                    <defs>
+                        <linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='0%'>
+                            <stop offset='0%' style='stop-color:#00793B;stop-opacity:1' />
+                            <stop offset='100%' style='stop-color:#1A237E;stop-opacity:1' />
+                        </linearGradient>
+                    </defs>
+                    <text x='100' y='35' font-family='Arial, sans-serif' font-size='32' font-weight='bold' text-anchor='middle' fill='url(#grad)'>AIPS</text>
+                    <text x='100' y='60' font-family='Arial, sans-serif' font-size='14' text-anchor='middle' fill='#00793B'>Safety & Clean</text>
+                </svg>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-3 fw-bold mb-4">Safety & Clean</h1>
+                    <p class="lead mb-4">Your trusted partner for eco-friendly, clean, and safe packaging solutions. We provide high-quality packaging products that protect your goods while caring for the environment.</p>
+                    <a href="#products" class="btn btn-light btn-lg px-5">Explore Products</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 fw-bold mb-4" style="color: var(--primary-blue);">About All In Packaging Solution</h2>
+                    <p class="lead">At AIPS, we specialize in providing eco-friendly packaging solutions that meet the highest standards of safety and cleanliness. Our commitment to sustainability and quality ensures that your products are protected while minimizing environmental impact.</p>
+                    <p>We offer a comprehensive range of packaging products including cups, boxes, containers, and custom solutions tailored to your specific needs. Every product we deliver reflects our dedication to the "Safety & Clean" philosophy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <i class="bi bi-shield-check" style="font-size: 3rem; color: var(--primary-green);"></i>
+                        <h4 class="mt-3">Safe & Secure</h4>
+                        <p>All our packaging products meet international safety standards, ensuring your products are protected.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <i class="bi bi-droplet" style="font-size: 3rem; color: var(--primary-green);"></i>
+                        <h4 class="mt-3">Eco-Friendly</h4>
+                        <p>We prioritize sustainability with environmentally responsible materials and manufacturing processes.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <i class="bi bi-star" style="font-size: 3rem; color: var(--primary-green);"></i>
+                        <h4 class="mt-3">Premium Quality</h4>
+                        <p>High-quality materials and rigorous quality control ensure excellence in every product.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-5">
+        <div class="container">
+            <h2 class="display-5 fw-bold text-center mb-5" style="color: var(--primary-blue);">Our Products</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="product-card">
+                        <div class="product-image d-flex align-items-center justify-content-center">
+                            <i class="bi bi-cup-straw" style="font-size: 5rem; color: var(--primary-green);"></i>
+                        </div>
+                        <div class="product-info">
+                            <span class="badge bg-success mb-2">Cups</span>
+                            <h5>Eco Paper Cups</h5>
+                            <p class="text-muted">Biodegradable paper cups perfect for hot and cold beverages.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">$12.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="product-card">
+                        <div class="product-image d-flex align-items-center justify-content-center">
+                            <i class="bi bi-box-seam" style="font-size: 5rem; color: var(--primary-green);"></i>
+                        </div>
+                        <div class="product-info">
+                            <span class="badge bg-success mb-2">Boxes</span>
+                            <h5>Takeaway Boxes</h5>
+                            <p class="text-muted">Sturdy takeaway boxes for food delivery with leak-proof design.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">$18.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="product-card">
+                        <div class="product-image d-flex align-items-center justify-content-center">
+                            <i class="bi bi-basket" style="font-size: 5rem; color: var(--primary-green);"></i>
+                        </div>
+                        <div class="product-info">
+                            <span class="badge bg-success mb-2">Containers</span>
+                            <h5>Food Storage Containers</h5>
+                            <p class="text-muted">Safe food storage containers with airtight seal. BPA-free.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">$24.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 mb-4">Ready to Get Started?</h2>
+                    <p class="lead mb-4">Discover our full range of eco-friendly packaging solutions and place your order today.</p>
+                    <a href="#contact" class="btn btn-light btn-lg px-5">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="display-5 fw-bold text-center mb-5" style="color: var(--primary-blue);">Contact Us</h2>
+            <div class="row g-4 mb-5">
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <i class="bi bi-geo-alt" style="font-size: 3rem; color: var(--primary-green);"></i>
+                        <h5 class="mt-3">Address</h5>
+                        <p class="text-muted">123 Packaging Street<br>Business District<br>City, State 12345</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <i class="bi bi-telephone" style="font-size: 3rem; color: var(--primary-green);"></i>
+                        <h5 class="mt-3">Phone</h5>
+                        <p class="text-muted">+1 (555) 123-4567<br>+1 (555) 123-4568<br>Mon-Fri 9am-6pm</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <i class="bi bi-envelope" style="font-size: 3rem; color: var(--primary-green);"></i>
+                        <h5 class="mt-3">Email</h5>
+                        <p class="text-muted">info@aips.com<br>sales@aips.com<br>support@aips.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="alert alert-info">
+                        <h5><i class="bi bi-info-circle"></i> Full PHP E-commerce Platform</h5>
+                        <p class="mb-0">This is a demo static page. The complete website includes a full PHP backend with MySQL database, shopping cart, Flutterwave payment integration, and admin dashboard for managing products and orders.</p>
+                        <p class="mb-0 mt-2"><strong>Setup Instructions:</strong></p>
+                        <ol class="mb-0">
+                            <li>Deploy to a PHP hosting server (e.g., shared hosting, VPS)</li>
+                            <li>Create MySQL database and run <code>config/install.php</code></li>
+                            <li>Update Flutterwave keys in <code>payment.php</code></li>
+                            <li>Admin login: username: <code>admin</code>, password: <code>admin123</code></li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <svg xmlns='http://www.w3.org/2000/svg' width='150' height='60' viewBox='0 0 200 80' class="mb-3">
+                        <defs>
+                            <linearGradient id='grad2' x1='0%' y1='0%' x2='100%' y2='0%'>
+                                <stop offset='0%' style='stop-color:#00793B;stop-opacity:1' />
+                                <stop offset='100%' style='stop-color:#1A237E;stop-opacity:1' />
+                            </linearGradient>
+                        </defs>
+                        <text x='100' y='35' font-family='Arial, sans-serif' font-size='32' font-weight='bold' text-anchor='middle' fill='url(#grad2)'>AIPS</text>
+                        <text x='100' y='60' font-family='Arial, sans-serif' font-size='14' text-anchor='middle' fill='#00793B'>Safety & Clean</text>
+                    </svg>
+                    <p class="text-muted">Your trusted partner for eco-friendly, clean, and safe packaging solutions.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-muted text-decoration-none">Home</a></li>
+                        <li><a href="#about" class="text-muted text-decoration-none">About</a></li>
+                        <li><a href="#products" class="text-muted text-decoration-none">Products</a></li>
+                        <li><a href="#contact" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Connect With Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-muted me-3"><i class="bi bi-facebook" style="font-size: 1.5rem;"></i></a>
+                        <a href="#" class="text-muted me-3"><i class="bi bi-twitter" style="font-size: 1.5rem;"></i></a>
+                        <a href="#" class="text-muted me-3"><i class="bi bi-instagram" style="font-size: 1.5rem;"></i></a>
+                        <a href="#" class="text-muted"><i class="bi bi-linkedin" style="font-size: 1.5rem;"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center">
+                <p class="text-muted mb-0">&copy; 2024 All In Packaging Solution (AIPS). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
